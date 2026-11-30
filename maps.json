@@ -86,6 +86,20 @@
       "category": "street"
     },
     {
+      "id": "global_hybrid_2",
+      "name": "Bing Hybrid",
+      "url": "https://ecn.t{s}.tiles.virtualearth.net/tiles/h{q}.jpeg?g=1",
+      "referer": "https://www.bing.com/maps",
+      "subdomains": ["0", "1", "2", "3"],
+      "scheme": "quadkey",
+      "minZoom": 0,
+      "maxZoom": 19,
+      "attribution": "© Microsoft",
+      "allowOfflineDownload": true,
+      "allowImageExport": true,
+      "category": "hybrid"
+    },
+    {
       "id": "global_imagery_3",
       "name": "Esri World Imagery",
       "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
